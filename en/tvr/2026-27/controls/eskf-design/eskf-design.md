@@ -2,9 +2,9 @@
 title: INS design overview
 description: ''
 published: true
-date: '2026-11-29T22:52:42.151Z'
+date: '2026-11-29T22:53:34.003Z'
 tags: []
-editor: markdown
+editor: visual
 dateCreated: '2026-11-29T22:52:42.151Z'
 ---
 
