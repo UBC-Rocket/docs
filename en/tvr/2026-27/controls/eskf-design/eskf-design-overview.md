@@ -1,8 +1,8 @@
 ---
-title: Eskf design overview
+title: ESKF Equations
 description: ''
 published: true
-date: '2026-11-29T22:50:58.012Z'
+date: '2026-11-29T22:58:52.236Z'
 tags: []
 editor: markdown
 dateCreated: '2026-11-08T22:22:42.000Z'
