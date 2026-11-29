@@ -2,7 +2,7 @@
 title: INS design overview
 description: ''
 published: true
-date: '2026-11-29T22:53:34.003Z'
+date: '2026-11-29T22:57:06.871Z'
 tags: []
 editor: visual
 dateCreated: '2026-11-29T22:52:42.151Z'
@@ -12,7 +12,7 @@ dateCreated: '2026-11-29T22:52:42.151Z'
 ```xml
 <mxfile host="embed.diagrams.net">
   <diagram name="Page-1" id="0">
-    <mxGraphModel dx="1646" dy="1158" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1295" dy="911" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
