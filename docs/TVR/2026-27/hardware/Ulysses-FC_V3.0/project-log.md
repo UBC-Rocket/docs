@@ -16,14 +16,30 @@ Conventions (optional tags for findability later):
 
 ## Open Action Items
 
-Live list of open items. Add here the moment something comes up; remove when when done.
+Live list of open items. Add here the moment something comes up; check off and move to Closed Action Items when done.
 
-- [ ] <open item>
+- [ ] Continue post-fab schematic and layout review of Ulysses-FC V3.0 and backplane, and log any newly found defects in `post-fab-defects.md`
+- [ ] Write a bring-up test plan for Ulysses-FC V3.0 and backplane
+- [ ] Assemble Ulysses-FC V3.0 in-house (including 0402 RF front end, soldering practice, and transferring `STM32H745` from previous FC) and apply post-fab mitigations
+- [ ] Validate raw sensor data during bring-up, test the magnetometer (`MMC5983MA`), and evaluate mu-metal shielding
+- [ ] Finalize 915 MHz FHSS configuration details (number of channels and bandwidth)
+- [ ] Decide on long-term battery connector harness (using three parallel XT60 connectors until custom ESC is ready)
+- [ ] Evaluate optical flow sensor for position hold (Phase 2)
 
 <details>
 <summary>Closed Action Items (click to expand)</summary>
 
-- [x] <finished item> (yyyy-mm-dd, one-line resolution or 'dropped: reason')
+- [x] Select board-to-board mezzanine connector and complete pin assignment (2026-09-15, chose `BB51-84AT-1-3HB` 84-pin 1 mm pitch keyed connector and finalized pinout)
+- [x] Decide RTK correction method with firmware (2026-09-15, firmware going with NTRIP and a free RTCM service)
+- [x] Finalize 915 MHz telemetry radio specs (2026-09-15, 300 kbps GFSK-FHSS, 30 dBm TX with external gain/FEM, antenna diversity, 2 dBi antenna)
+- [x] Add VBAT to pin assignment doc (2026-09-22, added VBAT to mezzanine pinout)
+- [x] Select IMU, barometer, magnetometer, and CAN transceiver (2026-10-02, finalized `ICM-40609-D`, `BMP585`, `MMC5983MA`, and `TCAN1044`)
+- [x] Add SD card schematic for raw sensor logging and finalize STM32CubeMX `.ioc` file (2026-10-10, SD card schematic done and `.ioc` finalized with David)
+- [x] Evaluate GNSS SAW filter and fix GNSS TVS diode type (2026-10-16, added `SAFEA1G58KA0F00R15` SAW and replaced unidirectional TVS with bidirectional TVS)
+- [x] Finalize RF front-end SPICE simulations, switch to FEM IC with 0402 passives, and finish RF and board routing (2026-11-07, tuned 0402 chain with FEM, updated coplanar waveguide impedance profiles, and finished layout)
+- [x] Decide whether to split the FC board (2026-11-08, dropped: keeping single board after team discussions)
+- [x] Resolve 12V-GND mezzanine routing conflict (2026-11-08, moved +12V to backplane per Annie's suggestion)
+- [x] Implement Alex's DFT/DFM design review feedback and order fabrication (2026-11-13, completed review updates and placed fab order)
 
 </details>
 

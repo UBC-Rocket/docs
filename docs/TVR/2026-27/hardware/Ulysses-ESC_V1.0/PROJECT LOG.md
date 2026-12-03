@@ -1,5 +1,33 @@
 # Ulysses-ESC_1.0 Project Log
 
+**Project:** Ulysses-ESC V1.0    
+**Maintainer:** Gugan Sivakumar    
+**Started:** 2026-08-09
+
+---
+
+## Open Action Items
+
+Live list of open items. Add here the moment something comes up; check off and move to Closed Action Items when done.
+
+- [ ] Discuss and decide ESC MCU to FC communication architecture with firmware (AM32-only on ESC MCUs vs custom firmware controlling gate driver plus UART packet to FC)
+- [ ] Complete 48 kHz PWM rise and fall time calculations for gate drive and MOSFET switching
+- [ ] Finish overshoot and undershoot analysis and size VBAT/phase low-ESR decoupling capacitor network and TVS diodes for worst-case voltage spikes and back-EMF
+- [ ] Add vertical bottom-mounted Dynamixel connector (+12V over 6 parallel B2B pins with adjacent GND pins) to ESC PCB schematic
+- [ ] Add battery balance JST connector to ESC PCB schematic and route cell voltages through the B2B connector to the backplane
+- [ ] Complete dual-channel ESC schematics (one `STM32G071C8T6` per channel, `DRV8353SRTAR`, `IAUC120N04S6L005ATMA1`, shunt current sensing, fuel gauge I2C to FC) and PCB layout with outer-layer pours and thermal vias
+
+<details>
+<summary>Closed Action Items (click to expand)</summary>
+
+- [x] Decide motor commutation architecture (2026-08-10, chose Six-Step Trapezoidal commutation with AM32 over FOC)
+- [x] Select MOSFET, MCU, and gate driver IC and add Altium footprints (2026-08-15, chose `IAUC120N04S6L005ATMA1` FET, `STM32G071C8T6` MCU, and `DRV8353SRTAR` gate driver)
+- [x] Finalize battery charger, balancing, and monitoring placement across stack (2026-09-12, moved USB-C PD charger to standalone DFT PCB; balancing/monitoring on backplane; fuel gauge and shunt sensing on ESC)
+- [x] Select board-to-board connector and complete pin assignment (2026-09-15, chose `BB51-84AT-1-3HB` 84-pin 1 mm pitch keyed connector; superseded earlier TE 50-pin sample plan)
+- [x] Fix single-MCU-for-two-channels architecture error (2026-09-15, updated to one `STM32G071C8T6` MCU per channel after Ken's review)
+
+</details>
+
 ## DATE: August 9, 2026
 
 - Finally understood why 3 phase is more effecient fundamentally, and finally able to feel it make it sense. (Kind of had a idea before but could not feel it)
