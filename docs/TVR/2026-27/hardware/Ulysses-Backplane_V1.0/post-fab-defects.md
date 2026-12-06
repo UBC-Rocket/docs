@@ -42,12 +42,12 @@ _None found._
 
 # MAJOR
 
-### M001: BMS IC (BQ76942) sourcing issue, drop-IN replacement needs rework
+### M001: BMS IC (BQ76942) sourcing issue, drop-IN replacement (BQ769142) needs rework
 - **Date found:** 01/12/2026
 - **Status:** Mitigated
 - **Subsystem:** BMS
 - **Subsystem-Priority:** Low
-- **Description:** BMS IC (BQ76942) especially I2C variant is out of stock across all major suppliers. Found one drop in replacement but still needs some rework which could have been done on schematic itself to make it compatable with all of TI's BQ769xx series IC with TQFP-48 package, there is post on this in TI forum (https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/1166147/bq76942-using-bq76942-and-bq76952-alternatively?tisearch=e2e-sitesearch&keymatch=BQ76942%20BQ76952_)
+- **Description:** BMS IC (BQ76942) especially I2C variant is out of stock across all major suppliers. Found one drop in replacement (BQ769142) but still needs some rework which could have been done on schematic itself to make it compatable with all of TI's BQ769xx series IC with TQFP-48 package, there is post on this in TI forum (https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/1166147/bq76942-using-bq76942-and-bq76952-alternatively?tisearch=e2e-sitesearch&keymatch=BQ76942%20BQ76952_)
 - **Root cause:** Should have kept track of stock for major IC's and not release the board until stock is confimed
 - **Impact on this board:** Needs a bit of rework but no impact otherwise
 - **Mitigation (this board):** Short all NC pins to its adjacent higher VCELL pin, just assemble board as usual and short the pins using iron after that 
