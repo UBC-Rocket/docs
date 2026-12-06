@@ -68,12 +68,9 @@ _None found._
 
 ## Next Rev action list (rolled up from above, most severe first)
 
-- M001, CAN TXD/RXD straight-through
-- m001, RF-line TVS: higher VRWM, low-cap part
+- M001, BMS IC (BQ76942) sourcing issue, drop-IN replacement needs rework
 
 ## Process lessons (carry forward, not board-specific)
 Patterns behind the defects, so the same mistakes does not occur again.
 
-- Question everything and Never use something you do not understand
-
-- Properly review even the simplest and straight forward section
+- Always design with sourcing in mind, verify stock and never relase a board without finalizing BOM
